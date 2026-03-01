@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MIM Servis</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+body {
+  margin:0;
+  font-family: Arial, sans-serif;
+  background:#f9f9f9;
+  color:#000;
+}
+
+a { text-decoration:none; color:inherit; }
+
+/* ===== NAVBAR ===== */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 40px;
+  z-index: 1000;
+}
+
+.nav-logo img { height: 45px; }
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: #fff;
+  font-weight: bold;
+}
+
+.nav-links a:hover { color: #4da3ff; }
+
+/* ===== HEADER ===== */
+header {
+  margin-top: 80px;
+  background: linear-gradient(135deg, #000, #222, #001f7a);
+  color:#fff;
+  padding:100px 20px;
+  text-align:center;
+}
+
+.header-logo img {
+  height: 120px;
+  margin-bottom: 20px;
+}
+
+.hero-button {
+  background:#fff;
+  color:#001f7a;
+  border:none;
+  padding:14px 30px;
+  font-weight:bold;
+  cursor:pointer;
+  border-radius:8px;
+}
+
+/* ===== SECTIONS ===== */
+section {
+  max-width: 1000px;
+  margin:auto;
+  padding:80px 20px;
+}
+
+section:nth-child(even) {
+  background:#f2f2f2;
+  border-radius:10px;
+}
+
+h2 {
+  border-bottom: 3px solid #001f7a;
+  padding-bottom:12px;
+  margin-bottom:30px;
+  text-transform: uppercase;
+}
+
+.icon {
+  font-size:2.5em;
+  color:#001f7a;
+  margin-bottom:15px;
+}
+
+ul { padding-left:20px; }
+
+footer {
+  background:#001f7a;
+  color:#fff;
+  text-align:center;
+  padding:25px;
+}
+
+@media(max-width:800px){
+  .nav-links { flex-direction: column; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-logo">
+    <img src="logo.png" alt="MIM Servis logo">
+  </div>
+  <ul class="nav-links">
+    <li><a href="#pocetna">Početna</a></li>
+    <li><a href="#kuhinje">Kuhinje</a></li>
+    <li><a href="#hladenje">Hlađenje</a></li>
+    <li><a href="#ventilacija">Ventilacija</a></li>
+    <li><a href="#kontakt">Kontakt</a></li>
+  </ul>
+</nav>
+
+<!-- HEADER -->
+<header id="pocetna">
+  <div class="header-logo">
+    <img src="logo.png" alt="MIM Servis">
+  </div>
+  <p>Pouzdana montaža i servis za klime, kuhinje, ventilaciju i ugostiteljsku opremu</p>
+  <button class="hero-button" onclick="document.getElementById('kontakt').scrollIntoView({behavior:'smooth'})">
+    Kontaktirajte nas
+  </button>
+</header>
+
+<!-- O NAMA -->
+<section>
+  <h2>O nama</h2>
+  <p>
+    MIM Servis specijaliziran je za profesionalnu montažu, servis i održavanje
+    klimatizacijskih, ventilacijskih i kuhinjskih sustava.
+    Radimo s privatnim i poslovnim klijentima diljem Slavonije.
+  </p>
+</section>
+
+<!-- KUHINJE -->
+<section id="kuhinje">
+  <h2>Kuhinje i ugostiteljska oprema</h2>
+  <i class="bi bi-fan icon"></i>
+  <p>
+    Nudimo kompletnu uslugu za profesionalne kuhinje, restorane i ugostiteljske objekte.
+  </p>
+  <ul>
+    <li>Montaža profesionalnih kuhinjskih napa</li>
+    <li>Ugradnja inox napa i kanala</li>
+    <li>Montaža ugostiteljske kuhinjske opreme</li>
+    <li>Servis i održavanje kuhinjskih sustava</li>
+    <li>Prilagodba postojećih kuhinja prema propisima</li>
+  </ul>
+</section>
+
+<!-- HLADENJE -->
+<section id="hladenje">
+  <h2>Hlađenje i klima uređaji</h2>
+  <i class="bi bi-snow icon"></i>
+  <p>
+    Vršimo profesionalnu montažu i servis klima uređaja za stambene i poslovne prostore.
+  </p>
+  <ul>
+    <li>Montaža split i multi-split klima</li>
+    <li>Servis i punjenje klima uređaja</li>
+    <li>Redovno održavanje i čišćenje</li>
+    <li>Klima sustavi za poslovne objekte</li>
+    <li>Brza intervencija i dijagnostika</li>
+  </ul>
+</section>
+
+<!-- VENTILACIJA -->
+<section id="ventilacija">
+  <h2>Ventilacijski sustavi</h2>
+  <i class="bi bi-wind icon"></i>
+  <p>
+    Projektiramo i montiramo ventilacijske sustave za profesionalne kuhinje,
+    restorane, hale i poslovne prostore.
+  </p>
+  <ul>
+    <li>Projektiranje ventilacijskih sustava</li>
+    <li>Montaža ventilacijskih kanala</li>
+    <li>Ugradnja ventilatora i rekuperatora</li>
+    <li>Servis i održavanje ventilacije</li>
+    <li>Rješenja prema HACCP i zakonskim normama</li>
+  </ul>
+</section>
+
+<!-- KONTAKT -->
+<section id="kontakt">
+  <h2>Kontakt</h2>
+  <p><strong>Telefon:</strong> 099 800 6505</p>
+  <p><strong>Email:</strong> info@mimservis.hr</p>
+
+  <form>
+    <input type="text" placeholder="Ime" required>
+    <input type="email" placeholder="Email" required>
+    <textarea placeholder="Poruka" required></textarea>
+    <button type="submit">Pošalji</button>
+  </form>
+</section>
+
+<footer>
+  © 2026 MIM Servis
+</footer>
+
+</body>
+</html>
